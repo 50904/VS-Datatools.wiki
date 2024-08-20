@@ -26,3 +26,7 @@ FROM            dbo.Lainaaja
 GO
 
 ```
+Näkymää hyödynnetään seuraavassa lomakkeessa:
+
+![MSACCESS_OhUNFggX7B](https://github.com/user-attachments/assets/8e03e161-9eca-4c72-b02a-660e36ba298d)
+
