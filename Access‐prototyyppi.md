@@ -4,7 +4,7 @@ prototyyppejä. Web-sovelluksissa käytetään usein Figmaa. C#-sovelluksiin se 
 jolloin voi käyttää Office-paketin Access-lomakkeita, käyttöliittymän suunnitteluun ja esittelyyn.
 
 # SQL Server näkymät
-Käyttöliittymässä tarvitaan usein useammasta taulusta saatavia tieotja tai joudutaan yhditämään eri
+Käyttöliittymässä tarvitaan usein useammasta taulusta saatavia tietoja tai joudutaan yhditämään eri
 sarakkeiden tietoja. Luomalla näkymiä  tietokantapalvelimeen saadaan tarvittavat tiedot. Seuraavassa
 esimerkissä luodaan näkymä, jola yhdistetään Sukunimi ja etunimi yhdeksi tiedoksi Access:n
 yhdistelmäruutua (combo box) varten:
