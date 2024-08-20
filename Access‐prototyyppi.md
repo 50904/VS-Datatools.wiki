@@ -30,3 +30,10 @@ Näkymää hyödynnetään seuraavassa lomakkeessa:
 
 ![MSACCESS_OhUNFggX7B](https://github.com/user-attachments/assets/8e03e161-9eca-4c72-b02a-660e36ba298d)
 
+Sovellusta varten tarvitaan seuraavat näkymät
+
+* Lainassa olevat laitteet: lainauspäivä on määritelty, palautuspäivä puuttuu
+* Vapaat laitteet, ei lainauspäivää, joka tänään tai tulevaisuudessa
+*Laitteet, joista varaus nyt tai tulevaisuudessa
+
+:bulb: NULL-arvot, suurempi tai yhtäsuuri, joukko-opillinen erotus (EXCEPT)
